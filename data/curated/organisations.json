@@ -1,0 +1,153 @@
+{
+ "checked": "2026-12",
+ "note": "Verified: official website checked by the maintainers. Email only where the organisation publishes it.",
+ "umbrella": [
+  {
+   "name": "FEDER – Federación Española de Enfermedades Raras",
+   "country": "ES",
+   "url": "https://www.enfermedades-raras.org/"
+  },
+  {
+   "name": "Raríssimas – Associação Nacional de Deficiências Mentais e Raras",
+   "country": "PT",
+   "url": "https://www.rarissimas.pt/"
+  },
+  {
+   "name": "EURORDIS – Rare Diseases Europe",
+   "country": "EU",
+   "url": "https://www.eurordis.org/"
+  }
+ ],
+ "items": [
+  {
+   "id": "ASEM",
+   "name": "Federación ASEM (Federación Española de Enfermedades Neuromusculares)",
+   "country": "ES",
+   "url": "https://www.asem-esp.org/",
+   "email": null,
+   "orpha": [
+    70,
+    273,
+    365,
+    589,
+    98896
+   ]
+  },
+  {
+   "id": "APN",
+   "name": "APN – Associação Portuguesa de Neuromusculares",
+   "country": "PT",
+   "url": "https://www.apn.pt/",
+   "email": "info@apn.pt",
+   "orpha": [
+    70,
+    273,
+    365,
+    589,
+    803,
+    98896
+   ]
+  },
+  {
+   "id": "DPPE",
+   "name": "Duchenne Parent Project España",
+   "country": "ES",
+   "url": "https://www.duchenne-spain.org/",
+   "email": null,
+   "orpha": [
+    98896
+   ]
+  },
+  {
+   "id": "FAME",
+   "name": "FundAME – Fundación Atrofia Muscular Espinal",
+   "country": "ES",
+   "url": "https://www.fundame.net/",
+   "email": null,
+   "orpha": [
+    70
+   ]
+  },
+  {
+   "id": "LUZ",
+   "name": "Fundación Luzón (ELA)",
+   "country": "ES",
+   "url": "https://ffluzon.org/",
+   "email": null,
+   "orpha": [
+    803
+   ]
+  },
+  {
+   "id": "FEFQ",
+   "name": "Federación Española de Fibrosis Quística",
+   "country": "ES",
+   "url": "https://fibrosisquistica.org/",
+   "email": null,
+   "orpha": [
+    586
+   ]
+  },
+  {
+   "id": "FEDH",
+   "name": "Fedhemo – Federación Española de Hemofilia",
+   "country": "ES",
+   "url": "https://fedhemo.com/",
+   "email": "fedhemo@fedhemo.com",
+   "orpha": [
+    98878,
+    98879
+   ]
+  },
+  {
+   "id": "IHA",
+   "name": "Directório internacional de associações de Huntington (ACHE, APDH e outras)",
+   "country": "INT",
+   "url": "https://huntington-disease.org/findyournationalorganization/",
+   "email": null,
+   "orpha": [
+    399
+   ]
+  },
+  {
+   "id": "CJD",
+   "name": "The CJD Support Network",
+   "country": "UK",
+   "url": "https://www.cjdsupport.net/",
+   "email": null,
+   "orpha": [
+    204
+   ]
+  },
+  {
+   "id": "DRV",
+   "name": "Fundación Síndrome de Dravet",
+   "country": "ES",
+   "url": "https://dravetfoundation.eu/",
+   "email": null,
+   "orpha": [
+    33069
+   ]
+  },
+  {
+   "id": "ALPE",
+   "name": "Fundación ALPE Acondroplasia",
+   "country": "ES",
+   "url": "https://www.fundacionalpe.com/",
+   "email": null,
+   "orpha": [
+    15
+   ]
+  },
+  {
+   "id": "PWS",
+   "name": "AESPW – Asociación Española para el Síndrome de Prader-Willi",
+   "country": "ES",
+   "url": "https://www.prader-willi-esp.com/",
+   "email": null,
+   "orpha": [
+    739
+   ]
+  }
+ ]
+}

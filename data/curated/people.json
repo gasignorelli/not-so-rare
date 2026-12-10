@@ -1,0 +1,143 @@
+{
+ "checked": "2026-12",
+ "note": "Only people who spoke publicly about their own condition, or historical figures with a documented diagnosis. No photos.",
+ "items": [
+  {
+   "orpha": 803,
+   "name": "Juan Carlos Unzué",
+   "years": "1967",
+   "bio": {
+    "pt": "Ex-guarda-redes e treinador (FC Barcelona, Celta). Anunciou o diagnóstico em 2020 e tornou-se uma das vozes mais ativas pela lei ELA em Espanha.",
+    "es": "Exportero y entrenador (FC Barcelona, Celta). Anunció su diagnóstico en 2020 y se convirtió en una de las voces más activas por la ley ELA en España.",
+    "en": "Former goalkeeper and coach (FC Barcelona, Celta). Announced his diagnosis in 2020 and became a leading voice for Spain's ALS law."
+   },
+   "wiki": "https://es.wikipedia.org/wiki/Juan_Carlos_Unzu%C3%A9",
+   "social": []
+  },
+  {
+   "orpha": 803,
+   "name": "Francisco Luzón",
+   "years": "1948–2021",
+   "bio": {
+    "pt": "Banqueiro. Após o diagnóstico, criou em 2016 a Fundación Luzón para apoiar doentes de ELA e a investigação.",
+    "es": "Banquero. Tras el diagnóstico creó en 2016 la Fundación Luzón para apoyar a pacientes de ELA y la investigación.",
+    "en": "Banker. After his diagnosis he set up the Fundación Luzón in 2016 to support people with ALS and research."
+   },
+   "wiki": "https://es.wikipedia.org/wiki/Francisco_Luz%C3%B3n",
+   "social": []
+  },
+  {
+   "orpha": 803,
+   "name": "Stephen Hawking",
+   "years": "1942–2018",
+   "bio": {
+    "pt": "Físico teórico. Diagnosticado com 21 anos, viveu mais de 50 anos com a doença.",
+    "es": "Físico teórico. Diagnosticado a los 21 años, vivió más de 50 años con la enfermedad.",
+    "en": "Theoretical physicist. Diagnosed at 21, he lived with the disease for more than 50 years."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Stephen_Hawking",
+   "social": []
+  },
+  {
+   "orpha": 803,
+   "name": "Lou Gehrig",
+   "years": "1903–1941",
+   "bio": {
+    "pt": "Jogador de basebol dos New York Yankees. Nos EUA, a ELA ficou conhecida pelo seu nome.",
+    "es": "Jugador de béisbol de los New York Yankees. En EE. UU. la ELA se conoce por su nombre.",
+    "en": "New York Yankees baseball player. In the US, ALS became known by his name."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Lou_Gehrig",
+   "social": []
+  },
+  {
+   "orpha": 70,
+   "name": "Shane Burcaw",
+   "years": "1992",
+   "bio": {
+    "pt": "Escritor e criador do canal de YouTube “Squirmy and Grubs”, onde fala com humor da vida com AME.",
+    "es": "Escritor y creador del canal de YouTube «Squirmy and Grubs», donde habla con humor de la vida con AME.",
+    "en": "Writer and creator of the YouTube channel “Squirmy and Grubs”, about life with SMA, with humour."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Shane_Burcaw",
+   "social": [
+    {
+     "name": "Instagram",
+     "url": "https://www.instagram.com/shaneburcaw/"
+    }
+   ]
+  },
+  {
+   "orpha": 558,
+   "name": "Isaiah Austin",
+   "years": "1993",
+   "bio": {
+    "pt": "Basquetebolista. Recebeu o diagnóstico em 2014, dias antes do draft da NBA, e passou a sensibilizar para a síndrome.",
+    "es": "Jugador de baloncesto. Recibió el diagnóstico en 2014, días antes del draft de la NBA, y empezó a dar visibilidad al síndrome.",
+    "en": "Basketball player. Diagnosed in 2014, days before the NBA draft, and went on to raise awareness of the syndrome."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Isaiah_Austin",
+   "social": []
+  },
+  {
+   "orpha": 399,
+   "name": "Woody Guthrie",
+   "years": "1912–1967",
+   "bio": {
+    "pt": "Cantor folk norte-americano. A sua doença ajudou a dar visibilidade à investigação sobre Huntington.",
+    "es": "Cantante folk estadounidense. Su enfermedad ayudó a dar visibilidad a la investigación sobre Huntington.",
+    "en": "American folk singer. His illness helped bring attention to Huntington's research."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Woody_Guthrie",
+   "social": []
+  },
+  {
+   "orpha": 98879,
+   "name": "Alexei Nikolaevich Romanov",
+   "years": "1904–1918",
+   "bio": {
+    "pt": "Herdeiro do trono russo. Análises genéticas de 2009 identificaram a sua hemofilia como tipo B.",
+    "es": "Heredero del trono ruso. Análisis genéticos de 2009 identificaron su hemofilia como tipo B.",
+    "en": "Heir to the Russian throne. Genetic analysis in 2009 identified his haemophilia as type B."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Alexei_Nikolaevich,_Tsarevich_of_Russia",
+   "social": []
+  },
+  {
+   "orpha": 666,
+   "name": "Michel Petrucciani",
+   "years": "1962–1999",
+   "bio": {
+    "pt": "Pianista de jazz francês, um dos grandes da sua geração.",
+    "es": "Pianista de jazz francés, uno de los grandes de su generación.",
+    "en": "French jazz pianist, one of the great players of his generation."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Michel_Petrucciani",
+   "social": []
+  },
+  {
+   "orpha": 15,
+   "name": "Peter Dinklage",
+   "years": "1969",
+   "bio": {
+    "pt": "Ator norte-americano, premiado com vários Emmy.",
+    "es": "Actor estadounidense, ganador de varios Emmy.",
+    "en": "American actor, winner of several Emmy Awards."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Peter_Dinklage",
+   "social": []
+  },
+  {
+   "orpha": 586,
+   "name": "Claire Wineland",
+   "years": "1997–2018",
+   "bio": {
+    "pt": "Ativista e criadora de conteúdos. Falava abertamente da fibrose quística e criou uma fundação para apoiar famílias.",
+    "es": "Activista y creadora de contenidos. Hablaba abiertamente de la fibrosis quística y creó una fundación para apoyar a familias.",
+    "en": "Activist and content creator. Spoke openly about cystic fibrosis and started a foundation to support families."
+   },
+   "wiki": "https://en.wikipedia.org/wiki/Claire_Wineland",
+   "social": []
+  }
+ ]
+}

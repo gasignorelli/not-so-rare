@@ -1,0 +1,793 @@
+[
+ {
+  "o": 98896,
+  "n": {
+   "pt": "Distrofia muscular de Duchenne",
+   "es": "Distrofia muscular de Duchenne",
+   "en": "Duchenne muscular dystrophy"
+  },
+  "s": [
+   "DMD"
+  ],
+  "icd10": [
+   "G71.0"
+  ],
+  "sm": [
+   "weak",
+   "walk",
+   "heart",
+   "breath"
+  ],
+  "dr": [
+   [
+    "Duvyzat",
+    "givinostat",
+    "c"
+   ]
+  ]
+ },
+ {
+  "o": 70,
+  "n": {
+   "pt": "Atrofia muscular espinhal proximal",
+   "es": "Atrofia muscular espinal proximal",
+   "en": "Proximal spinal muscular atrophy"
+  },
+  "s": [
+   "SMA",
+   "AME"
+  ],
+  "icd10": [
+   "G12.0",
+   "G12.1"
+  ],
+  "sm": [
+   "weak",
+   "breath",
+   "swal"
+  ],
+  "dr": [
+   [
+    "Spinraza",
+    "nusinersen",
+    "a"
+   ],
+   [
+    "Zolgensma",
+    "onasemnogene abeparvovec",
+    "a"
+   ],
+   [
+    "Evrysdi",
+    "risdiplam",
+    "a"
+   ]
+  ]
+ },
+ {
+  "o": 324,
+  "n": {
+   "pt": "Doença de Fabry",
+   "es": "Enfermedad de Fabry",
+   "en": "Fabry disease"
+  },
+  "s": [
+   "Anderson-Fabry"
+  ],
+  "icd10": [
+   "E75.2"
+  ],
+  "sm": [
+   "pain",
+   "kidn",
+   "heart"
+  ],
+  "dr": [
+   [
+    "Fabrazyme",
+    "agalsidase beta",
+    "a"
+   ],
+   [
+    "Replagal",
+    "agalsidase alfa",
+    "a"
+   ],
+   [
+    "Galafold",
+    "migalastat",
+    "a"
+   ]
+  ]
+ },
+ {
+  "o": 365,
+  "n": {
+   "pt": "Doença de Pompe",
+   "es": "Enfermedad de Pompe",
+   "en": "Pompe disease"
+  },
+  "s": [
+   "GSD II",
+   "glicogenose tipo 2"
+  ],
+  "icd10": [
+   "E74.0"
+  ],
+  "sm": [
+   "weak",
+   "breath",
+   "heart"
+  ],
+  "dr": [
+   [
+    "Myozyme",
+    "alglucosidase alfa",
+    "a"
+   ],
+   [
+    "Nexviadyme",
+    "avalglucosidase alfa",
+    "a"
+   ],
+   [
+    "Pombiliti + Opfolda",
+    "cipaglucosidase alfa + miglustat",
+    "a"
+   ]
+  ]
+ },
+ {
+  "o": 355,
+  "n": {
+   "pt": "Doença de Gaucher",
+   "es": "Enfermedad de Gaucher",
+   "en": "Gaucher disease"
+  },
+  "s": [
+   "GD"
+  ],
+  "icd10": [
+   "E75.2"
+  ],
+  "sm": [
+   "tired",
+   "bleed",
+   "livr",
+   "pain"
+  ],
+  "dr": [
+   [
+    "Cerezyme",
+    "imiglucerase",
+    "a"
+   ],
+   [
+    "VPRIV",
+    "velaglucerase alfa",
+    "a"
+   ],
+   [
+    "Cerdelga",
+    "eliglustat",
+    "a"
+   ]
+  ]
+ },
+ {
+  "o": 586,
+  "n": {
+   "pt": "Fibrose quística",
+   "es": "Fibrosis quística",
+   "en": "Cystic fibrosis"
+  },
+  "s": [
+   "CF",
+   "FQ",
+   "mucoviscidose"
+  ],
+  "icd10": [
+   "E84"
+  ],
+  "sm": [
+   "breath"
+  ],
+  "dr": [
+   [
+    "Kaftrio",
+    "elexacaftor / tezacaftor / ivacaftor",
+    "a"
+   ],
+   [
+    "Kalydeco",
+    "ivacaftor",
+    "a"
+   ],
+   [
+    "Orkambi",
+    "lumacaftor / ivacaftor",
+    "a"
+   ]
+  ]
+ },
+ {
+  "o": 716,
+  "n": {
+   "pt": "Fenilcetonúria",
+   "es": "Fenilcetonuria",
+   "en": "Phenylketonuria"
+  },
+  "s": [
+   "PKU",
+   "PCU"
+  ],
+  "icd10": [
+   "E70.0"
+  ],
+  "sm": [
+   "devd"
+  ],
+  "dr": [
+   [
+    "Kuvan",
+    "sapropterin",
+    "a"
+   ],
+   [
+    "Palynziq",
+    "pegvaliase",
+    "a"
+   ]
+  ]
+ },
+ {
+  "o": 399,
+  "n": {
+   "pt": "Doença de Huntington",
+   "es": "Enfermedad de Huntington",
+   "en": "Huntington disease"
+  },
+  "s": [
+   "HD",
+   "coreia de Huntington",
+   "corea de Huntington"
+  ],
+  "icd10": [
+   "G10"
+  ],
+  "sm": [
+   "invol",
+   "mem"
+  ],
+  "dr": []
+ },
+ {
+  "o": 204,
+  "n": {
+   "pt": "Doença de Creutzfeldt-Jakob esporádica",
+   "es": "Enfermedad de Creutzfeldt-Jakob esporádica",
+   "en": "Sporadic Creutzfeldt-Jakob disease"
+  },
+  "s": [
+   "DCJ",
+   "ECJ",
+   "CJD",
+   "sCJD",
+   "MCJ",
+   "Jakob-Creutzfeldt",
+   "Creutzfeldt Jacob",
+   "doença priónica",
+   "enfermedad priónica",
+   "prion disease"
+  ],
+  "icd10": [
+   "A81.0"
+  ],
+  "sm": [
+   "mem",
+   "invol",
+   "bal"
+  ],
+  "dr": []
+ },
+ {
+  "o": 803,
+  "n": {
+   "pt": "Esclerose lateral amiotrófica",
+   "es": "Esclerosis lateral amiotrófica",
+   "en": "Amyotrophic lateral sclerosis"
+  },
+  "s": [
+   "ELA",
+   "ALS",
+   "doença de Lou Gehrig",
+   "doença do neurónio motor",
+   "motor neuron disease"
+  ],
+  "icd10": [
+   "G12.2"
+  ],
+  "sm": [
+   "weak",
+   "swal",
+   "breath",
+   "walk"
+  ],
+  "dr": null
+ },
+ {
+  "o": 589,
+  "n": {
+   "pt": "Miastenia gravis",
+   "es": "Miastenia gravis",
+   "en": "Myasthenia gravis"
+  },
+  "s": [
+   "MG",
+   "miastenia grave"
+  ],
+  "icd10": [
+   "G70.0"
+  ],
+  "sm": [
+   "weak",
+   "swal"
+  ],
+  "dr": null
+ },
+ {
+  "o": 273,
+  "n": {
+   "pt": "Distrofia miotónica tipo 1",
+   "es": "Distrofia miotónica tipo 1",
+   "en": "Myotonic dystrophy type 1"
+  },
+  "s": [
+   "DM1",
+   "doença de Steinert",
+   "enfermedad de Steinert",
+   "Steinert disease"
+  ],
+  "icd10": [
+   "G71.1"
+  ],
+  "sm": [
+   "weak",
+   "heart"
+  ],
+  "dr": null
+ },
+ {
+  "o": 95,
+  "n": {
+   "pt": "Ataxia de Friedreich",
+   "es": "Ataxia de Friedreich",
+   "en": "Friedreich ataxia"
+  },
+  "s": [
+   "FA",
+   "FRDA"
+  ],
+  "icd10": [
+   "G11.1"
+  ],
+  "sm": [
+   "bal",
+   "walk",
+   "heart"
+  ],
+  "dr": null
+ },
+ {
+  "o": 778,
+  "n": {
+   "pt": "Síndrome de Rett",
+   "es": "Síndrome de Rett",
+   "en": "Rett syndrome"
+  },
+  "s": [
+   "RTT",
+   "Rett"
+  ],
+  "icd10": [
+   "F84.2"
+  ],
+  "sm": [
+   "devd",
+   "seiz"
+  ],
+  "dr": null
+ },
+ {
+  "o": 72,
+  "n": {
+   "pt": "Síndrome de Angelman",
+   "es": "Síndrome de Angelman",
+   "en": "Angelman syndrome"
+  },
+  "s": [
+   "AS",
+   "SA"
+  ],
+  "icd10": [
+   "Q93.5"
+  ],
+  "sm": [
+   "devd",
+   "seiz",
+   "bal"
+  ],
+  "dr": null
+ },
+ {
+  "o": 739,
+  "n": {
+   "pt": "Síndrome de Prader-Willi",
+   "es": "Síndrome de Prader-Willi",
+   "en": "Prader-Willi syndrome"
+  },
+  "s": [
+   "PWS",
+   "SPW"
+  ],
+  "icd10": [
+   "Q87.1"
+  ],
+  "sm": [
+   "eat",
+   "devd",
+   "short"
+  ],
+  "dr": null
+ },
+ {
+  "o": 908,
+  "n": {
+   "pt": "Síndrome do X frágil",
+   "es": "Síndrome del X frágil",
+   "en": "Fragile X syndrome"
+  },
+  "s": [
+   "FXS",
+   "X frágil",
+   "Martin-Bell"
+  ],
+  "icd10": [
+   "Q99.2"
+  ],
+  "sm": [
+   "devd"
+  ],
+  "dr": null
+ },
+ {
+  "o": 904,
+  "n": {
+   "pt": "Síndrome de Williams",
+   "es": "Síndrome de Williams",
+   "en": "Williams syndrome"
+  },
+  "s": [
+   "WS",
+   "Williams-Beuren"
+  ],
+  "icd10": [],
+  "sm": [
+   "devd",
+   "heart"
+  ],
+  "dr": null
+ },
+ {
+  "o": 33069,
+  "n": {
+   "pt": "Síndrome de Dravet",
+   "es": "Síndrome de Dravet",
+   "en": "Dravet syndrome"
+  },
+  "s": [
+   "epilepsia mioclónica grave da infância",
+   "severe myoclonic epilepsy in infancy",
+   "SMEI"
+  ],
+  "icd10": [],
+  "sm": [
+   "seiz",
+   "devd"
+  ],
+  "dr": null
+ },
+ {
+  "o": 805,
+  "n": {
+   "pt": "Esclerose tuberosa",
+   "es": "Esclerosis tuberosa",
+   "en": "Tuberous sclerosis complex"
+  },
+  "s": [
+   "TSC",
+   "complexo de esclerose tuberosa",
+   "doença de Bourneville"
+  ],
+  "icd10": [
+   "Q85.1"
+  ],
+  "sm": [
+   "seiz",
+   "skin",
+   "kidn"
+  ],
+  "dr": null
+ },
+ {
+  "o": 636,
+  "n": {
+   "pt": "Neurofibromatose tipo 1",
+   "es": "Neurofibromatosis tipo 1",
+   "en": "Neurofibromatosis type 1"
+  },
+  "s": [
+   "NF1",
+   "doença de von Recklinghausen",
+   "enfermedad de von Recklinghausen"
+  ],
+  "icd10": [
+   "Q85.0"
+  ],
+  "sm": [
+   "skin"
+  ],
+  "dr": null
+ },
+ {
+  "o": 98878,
+  "n": {
+   "pt": "Hemofilia A",
+   "es": "Hemofilia A",
+   "en": "Haemophilia A"
+  },
+  "s": [
+   "hemophilia A",
+   "défice de fator VIII",
+   "deficiencia de factor VIII"
+  ],
+  "icd10": [
+   "D66"
+  ],
+  "sm": [
+   "bleed"
+  ],
+  "dr": null
+ },
+ {
+  "o": 98879,
+  "n": {
+   "pt": "Hemofilia B",
+   "es": "Hemofilia B",
+   "en": "Haemophilia B"
+  },
+  "s": [
+   "hemophilia B",
+   "doença de Christmas",
+   "défice de fator IX"
+  ],
+  "icd10": [
+   "D67"
+  ],
+  "sm": [
+   "bleed"
+  ],
+  "dr": null
+ },
+ {
+  "o": 232,
+  "n": {
+   "pt": "Anemia falciforme",
+   "es": "Anemia falciforme",
+   "en": "Sickle cell anaemia"
+  },
+  "s": [
+   "drepanocitose",
+   "drepanocitosis",
+   "doença falciforme",
+   "sickle cell disease",
+   "SCD"
+  ],
+  "icd10": [
+   "D57"
+  ],
+  "sm": [
+   "tired",
+   "pain"
+  ],
+  "dr": null
+ },
+ {
+  "o": 848,
+  "n": {
+   "pt": "Beta-talassemia",
+   "es": "Beta-talasemia",
+   "en": "Beta-thalassaemia"
+  },
+  "s": [
+   "talassemia",
+   "talasemia",
+   "anemia de Cooley",
+   "thalassemia"
+  ],
+  "icd10": [
+   "D56.1"
+  ],
+  "sm": [
+   "tired"
+  ],
+  "dr": null
+ },
+ {
+  "o": 558,
+  "n": {
+   "pt": "Síndrome de Marfan",
+   "es": "Síndrome de Marfan",
+   "en": "Marfan syndrome"
+  },
+  "s": [
+   "MFS",
+   "Marfan"
+  ],
+  "icd10": [
+   "Q87.4"
+  ],
+  "sm": [
+   "tall",
+   "heart"
+  ],
+  "dr": null
+ },
+ {
+  "o": 905,
+  "n": {
+   "pt": "Doença de Wilson",
+   "es": "Enfermedad de Wilson",
+   "en": "Wilson disease"
+  },
+  "s": [
+   "degenerescência hepatolenticular",
+   "degeneración hepatolenticular"
+  ],
+  "icd10": [
+   "E83.0"
+  ],
+  "sm": [
+   "livr",
+   "invol"
+  ],
+  "dr": null
+ },
+ {
+  "o": 666,
+  "n": {
+   "pt": "Osteogénese imperfeita",
+   "es": "Osteogénesis imperfecta",
+   "en": "Osteogenesis imperfecta"
+  },
+  "s": [
+   "OI",
+   "ossos de vidro",
+   "huesos de cristal",
+   "brittle bone disease"
+  ],
+  "icd10": [
+   "Q78.0"
+  ],
+  "sm": [
+   "frac",
+   "short"
+  ],
+  "dr": null
+ },
+ {
+  "o": 15,
+  "n": {
+   "pt": "Acondroplasia",
+   "es": "Acondroplasia",
+   "en": "Achondroplasia"
+  },
+  "s": [
+   "ACH",
+   "nanismo"
+  ],
+  "icd10": [
+   "Q77.4"
+  ],
+  "sm": [
+   "short"
+  ],
+  "dr": null
+ },
+ {
+  "o": 881,
+  "n": {
+   "pt": "Síndrome de Turner",
+   "es": "Síndrome de Turner",
+   "en": "Turner syndrome"
+  },
+  "s": [
+   "monossomia X",
+   "monosomía X",
+   "45",
+   "X"
+  ],
+  "icd10": [
+   "Q96"
+  ],
+  "sm": [
+   "short",
+   "heart"
+  ],
+  "dr": null
+ },
+ {
+  "o": 213,
+  "n": {
+   "pt": "Cistinose",
+   "es": "Cistinosis",
+   "en": "Cystinosis"
+  },
+  "s": [
+   "cistinose nefropática",
+   "cystinosis"
+  ],
+  "icd10": [
+   "E72.0"
+  ],
+  "sm": [
+   "kidn",
+   "short"
+  ],
+  "dr": null
+ },
+ {
+  "o": 579,
+  "n": {
+   "pt": "Mucopolissacaridose tipo 1",
+   "es": "Mucopolisacaridosis tipo 1",
+   "en": "Mucopolysaccharidosis type 1"
+  },
+  "s": [
+   "MPS I",
+   "MPS1",
+   "Hurler",
+   "Hurler-Scheie",
+   "Scheie"
+  ],
+  "icd10": [
+   "E76.0"
+  ],
+  "sm": [
+   "short",
+   "heart",
+   "devd"
+  ],
+  "dr": null
+ },
+ {
+  "o": 117,
+  "n": {
+   "pt": "Doença de Behçet",
+   "es": "Enfermedad de Behçet",
+   "en": "Behçet disease"
+  },
+  "s": [
+   "síndrome de Behçet",
+   "Behcet"
+  ],
+  "icd10": [
+   "M35.2"
+  ],
+  "sm": [
+   "ulc",
+   "skin"
+  ],
+  "dr": null
+ }
+]

@@ -1,0 +1,130 @@
+{
+ "directory": "https://health.ec.europa.eu/rare-diseases-and-european-reference-networks/european-reference-networks_en",
+ "networks": [
+  "ERN BOND",
+  "ERN CRANIO",
+  "Endo-ERN",
+  "ERN EpiCARE",
+  "ERKNet",
+  "ERN-RND",
+  "ERNICA",
+  "ERN-LUNG",
+  "ERN-Skin",
+  "ERN EURACAN",
+  "EuroBloodNet",
+  "eUROGEN",
+  "EURO-NMD",
+  "ERN-EYE",
+  "ERN GENTURIS",
+  "ERN GUARD-HEART",
+  "ERN ITHACA",
+  "MetabERN",
+  "ERN PaedCan",
+  "ERN RARE-LIVER",
+  "ERN ReCONNET",
+  "ERN RITA",
+  "ERN TransplantChild",
+  "VASCERN"
+ ],
+ "diseaseNetworks": {
+  "15": [
+   "ERN BOND"
+  ],
+  "70": [
+   "EURO-NMD"
+  ],
+  "72": [
+   "ERN ITHACA"
+  ],
+  "95": [
+   "ERN-RND"
+  ],
+  "117": [
+   "ERN RITA"
+  ],
+  "213": [
+   "ERKNet",
+   "MetabERN"
+  ],
+  "232": [
+   "EuroBloodNet"
+  ],
+  "273": [
+   "EURO-NMD"
+  ],
+  "324": [
+   "MetabERN"
+  ],
+  "355": [
+   "MetabERN"
+  ],
+  "365": [
+   "MetabERN",
+   "EURO-NMD"
+  ],
+  "399": [
+   "ERN-RND"
+  ],
+  "558": [
+   "VASCERN"
+  ],
+  "579": [
+   "MetabERN"
+  ],
+  "586": [
+   "ERN-LUNG"
+  ],
+  "589": [
+   "EURO-NMD"
+  ],
+  "636": [
+   "ERN GENTURIS"
+  ],
+  "666": [
+   "ERN BOND"
+  ],
+  "716": [
+   "MetabERN"
+  ],
+  "739": [
+   "ERN ITHACA"
+  ],
+  "778": [
+   "ERN ITHACA"
+  ],
+  "803": [
+   "EURO-NMD"
+  ],
+  "805": [
+   "ERN EpiCARE"
+  ],
+  "848": [
+   "EuroBloodNet"
+  ],
+  "881": [
+   "Endo-ERN"
+  ],
+  "904": [
+   "ERN ITHACA"
+  ],
+  "905": [
+   "ERN RARE-LIVER"
+  ],
+  "908": [
+   "ERN ITHACA"
+  ],
+  "33069": [
+   "ERN EpiCARE"
+  ],
+  "98878": [
+   "EuroBloodNet"
+  ],
+  "98879": [
+   "EuroBloodNet"
+  ],
+  "98896": [
+   "EURO-NMD"
+  ]
+ },
+ "note": "diseaseNetworks is curated for the sample diseases; extend it (or import ern-centres.csv) as the project grows."
+}

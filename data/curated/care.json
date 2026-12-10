@@ -1,0 +1,156 @@
+{
+ "role": {
+  "cg": {
+   "pt": [
+    "Combine com a equipa de saúde um plano escrito: medicação, sinais de alarme e a quem ligar.",
+    "Peça a fisioterapeutas ou enfermeiros que lhe ensinem as tarefas práticas (posicionar, alimentar, usar equipamentos).",
+    "Deixe a pessoa decidir tudo o que puder: a autonomia também faz parte do cuidado.",
+    "Guarde numa pasta relatórios, contactos e datas de consultas; facilita cada nova consulta."
+   ],
+   "es": [
+    "Acuerda con el equipo sanitario un plan por escrito: medicación, señales de alarma y a quién llamar.",
+    "Pide a fisioterapeutas o enfermeras que te enseñen las tareas prácticas (colocar, alimentar, usar equipos).",
+    "Deja que la persona decida todo lo que pueda: la autonomía también forma parte del cuidado.",
+    "Guarda en una carpeta informes, contactos y fechas de consultas; facilita cada nueva visita."
+   ],
+   "en": [
+    "Agree a written plan with the care team: medicines, warning signs and who to call.",
+    "Ask physiotherapists or nurses to teach you the practical tasks (positioning, feeding, using equipment).",
+    "Let the person decide everything they can: independence is part of care too.",
+    "Keep reports, contacts and appointment dates in one folder; it makes every new visit easier."
+   ]
+  },
+  "fam": {
+   "pt": [
+    "Pergunte antes de ajudar: “Queres ajuda com isto?” respeita a autonomia.",
+    "Fale com a pessoa, não sobre ela, mesmo que tenha dificuldade em falar.",
+    "Ofereça ajuda concreta ao cuidador principal: uma tarde livre, uma refeição, uma boleia para a consulta.",
+    "Irmãos e crianças da família também precisam de explicações simples e de tempo só para eles."
+   ],
+   "es": [
+    "Pregunta antes de ayudar: «¿Quieres ayuda con esto?» respeta su autonomía.",
+    "Habla con la persona, no sobre ella, aunque le cueste hablar.",
+    "Ofrece ayuda concreta al cuidador principal: una tarde libre, una comida, llevarle a la consulta.",
+    "Los hermanos y los niños de la familia también necesitan explicaciones sencillas y tiempo para ellos."
+   ],
+   "en": [
+    "Ask before helping: “Would you like a hand with this?” respects their independence.",
+    "Talk to the person, not about them, even if speaking is hard for them.",
+    "Offer the main carer concrete help: a free afternoon, a meal, a lift to an appointment.",
+    "Siblings and children in the family also need simple explanations and time of their own."
+   ]
+  },
+  "fri": {
+   "pt": [
+    "Mantenha o contacto normal: continue a convidar, mesmo que a resposta seja muitas vezes “não”.",
+    "Ouça mais do que aconselha; evite comparar com outros casos ou sugerir curas.",
+    "Adapte os planos (acessibilidade, cansaço) em vez de os cancelar.",
+    "Pergunte o que é útil: pequenas ajudas regulares valem mais do que grandes gestos."
+   ],
+   "es": [
+    "Mantén el contacto normal: sigue invitando, aunque muchas veces la respuesta sea «no».",
+    "Escucha más de lo que aconsejas; evita comparar con otros casos o sugerir curas.",
+    "Adapta los planes (accesibilidad, cansancio) en vez de cancelarlos.",
+    "Pregunta qué es útil: pequeñas ayudas regulares valen más que grandes gestos."
+   ],
+   "en": [
+    "Keep in touch as usual: keep inviting, even if the answer is often “no”.",
+    "Listen more than you advise; avoid comparing with other cases or suggesting cures.",
+    "Adapt plans (access, tiredness) instead of cancelling them.",
+    "Ask what helps: small regular help is worth more than big gestures."
+   ]
+  }
+ },
+ "self": {
+  "pt": [
+   "Cuidar cansa: peça e aceite ajuda, e reserve tempo para si sem culpa.",
+   "As associações de doentes têm apoio psicológico e grupos de famílias (veja a aba Comunidade).",
+   "Informe-se sobre apoios sociais e laborais para cuidadores no seu país.",
+   "Se sentir exaustão ou tristeza que não passa, fale com o seu médico de família."
+  ],
+  "es": [
+   "Cuidar cansa: pide y acepta ayuda, y reserva tiempo para ti sin culpa.",
+   "Las asociaciones de pacientes ofrecen apoyo psicológico y grupos de familias (mira la pestaña Comunidad).",
+   "Infórmate sobre ayudas sociales y laborales para cuidadores en tu país.",
+   "Si sientes agotamiento o una tristeza que no pasa, habla con tu médico de familia."
+  ],
+  "en": [
+   "Caring is tiring: ask for and accept help, and keep time for yourself without guilt.",
+   "Patient associations offer psychological support and family groups (see the Community tab).",
+   "Find out about social and work support for carers in your country.",
+   "If you feel exhausted or a sadness that won't lift, talk to your GP."
+  ]
+ },
+ "sym": {
+  "weak": {
+   "pt": "Fraqueza ou quedas: retire tapetes soltos, garanta boa luz e peça ao fisioterapeuta que lhe ensine transferências seguras.",
+   "es": "Debilidad o caídas: quita alfombras sueltas, asegura buena luz y pide al fisioterapeuta que te enseñe traslados seguros.",
+   "en": "Weakness or falls: remove loose rugs, keep good lighting and ask the physiotherapist to teach you safe transfers."
+  },
+  "breath": {
+   "pt": "Respiração: aprenda com a equipa os sinais de alarme (lábios arroxeados, falta de ar em repouso) e o que fazer.",
+   "es": "Respiración: aprende con el equipo las señales de alarma (labios morados, falta de aire en reposo) y qué hacer.",
+   "en": "Breathing: learn the warning signs from the team (bluish lips, breathless at rest) and what to do."
+  },
+  "swal": {
+   "pt": "Engolir: refeições sem pressa e sentado direito; um terapeuta da fala pode indicar texturas seguras. Tosse frequente ao comer deve ser comunicada.",
+   "es": "Tragar: comidas sin prisa y bien sentado; un logopeda puede indicar texturas seguras. Avisa si tose a menudo al comer.",
+   "en": "Swallowing: unhurried meals, sitting upright; a speech therapist can advise safe textures. Report frequent coughing while eating."
+  },
+  "seiz": {
+   "pt": "Convulsões: mantenha a calma, proteja a cabeça, deite a pessoa de lado, não ponha nada na boca e cronometre. Ligue 112 se durar mais de 5 minutos.",
+   "es": "Convulsiones: mantén la calma, protege la cabeza, pon a la persona de lado, no metas nada en la boca y cronometra. Llama al 112 si dura más de 5 minutos.",
+   "en": "Seizures: stay calm, protect the head, turn the person on their side, put nothing in the mouth and time it. Call 112 if it lasts over 5 minutes."
+  },
+  "bleed": {
+   "pt": "Hemorragias: tenha à mão o plano de emergência e o contacto do centro de tratamento; depois de uma pancada na cabeça, procure ajuda mesmo sem sinais.",
+   "es": "Sangrados: ten a mano el plan de emergencia y el contacto del centro de tratamiento; tras un golpe en la cabeza, busca ayuda aunque no haya síntomas.",
+   "en": "Bleeding: keep the emergency plan and the treatment centre's contact at hand; after a knock to the head, get help even without symptoms."
+  },
+  "frac": {
+   "pt": "Ossos frágeis: peça à equipa que lhe ensine a pegar e mudar de posição com segurança; nunca puxe pelos braços ou pernas.",
+   "es": "Huesos frágiles: pide al equipo que te enseñe a coger y cambiar de postura con seguridad; nunca tires de brazos o piernas.",
+   "en": "Fragile bones: ask the team to teach you safe lifting and repositioning; never pull by the arms or legs."
+  },
+  "mem": {
+   "pt": "Memória e confusão: frases curtas, uma pergunta de cada vez, rotinas estáveis; corrigir ou discutir costuma aumentar a angústia.",
+   "es": "Memoria y confusión: frases cortas, una pregunta cada vez, rutinas estables; corregir o discutir suele aumentar la angustia.",
+   "en": "Memory and confusion: short sentences, one question at a time, steady routines; correcting or arguing tends to increase distress."
+  },
+  "invol": {
+   "pt": "Movimentos involuntários: dê tempo e espaço livre, e evite apressar; não são intencionais.",
+   "es": "Movimientos involuntarios: da tiempo y espacio libre, y evita meter prisa; no son intencionados.",
+   "en": "Involuntary movements: give time and clear space, and don't rush; they aren't intentional."
+  },
+  "bal": {
+   "pt": "Equilíbrio: corrimãos, barras no banho e calçado firme reduzem quedas.",
+   "es": "Equilibrio: pasamanos, barras en el baño y calzado firme reducen las caídas.",
+   "en": "Balance: handrails, bathroom grab bars and firm shoes reduce falls."
+  },
+  "devd": {
+   "pt": "Desenvolvimento: celebre pequenos progressos; terapias e escola funcionam melhor com um plano comum.",
+   "es": "Desarrollo: celebra los pequeños avances; las terapias y la escuela funcionan mejor con un plan común.",
+   "en": "Development: celebrate small progress; therapies and school work best with a shared plan."
+  },
+  "eat": {
+   "pt": "Fome excessiva: comida fora de vista e horários fixos ajudam; evite usar comida como recompensa e combine regras com toda a família.",
+   "es": "Hambre excesiva: comida fuera de la vista y horarios fijos ayudan; evita usar comida como premio y acuerda normas con toda la familia.",
+   "en": "Excessive hunger: food out of sight and fixed mealtimes help; avoid food as a reward and agree rules with the whole family."
+  },
+  "heart": {
+   "pt": "Coração: conheça os sinais de alarme indicados pelo cardiologista (desmaio, palpitações, dor no peito) e quando ligar 112.",
+   "es": "Corazón: conoce las señales de alarma que indique el cardiólogo (desmayo, palpitaciones, dolor en el pecho) y cuándo llamar al 112.",
+   "en": "Heart: know the warning signs the cardiologist gives you (fainting, palpitations, chest pain) and when to call 112."
+  },
+  "pain": {
+   "pt": "Dor: anote quando aparece e o que alivia, e leve o registo às consultas.",
+   "es": "Dolor: anota cuándo aparece y qué lo alivia, y lleva el registro a las consultas.",
+   "en": "Pain: note when it starts and what eases it, and bring the log to appointments."
+  },
+  "tired": {
+   "pt": "Cansaço: planeie o dia com pausas; o cansaço faz parte da doença, não é falta de vontade.",
+   "es": "Cansancio: planifica el día con pausas; el cansancio es parte de la enfermedad, no falta de ganas.",
+   "en": "Tiredness: plan the day with breaks; fatigue is part of the disease, not a lack of will."
+  }
+ }
+}

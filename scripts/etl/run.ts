@@ -83,7 +83,11 @@ async function main() {
   // 4. EMA medicines and orphan designations
   const medRaw = await get("EMA medicines", SRC.emaMedicines, FIXTURE.emaMedicines);
   const desRaw = await get("EMA orphan designations", SRC.emaDesignations, FIXTURE.emaDesignations);
-  const medicines = buildMedicines(medRaw ? JSON.parse(medRaw) : [], desRaw ? JSON.parse(desRaw) : [], items);
+  // curated extra names, used only for linking EMA records
+  let aliases: Record<string, string[]> = {};
+  try { aliases = JSON.parse(readFileSync(path.join(DATA_DIR, "curated", "aliases.json"), "utf8")).aliases; } catch {}
+  const forMatch = items.map((d) => (aliases[d.o] ? { ...d, s: { ...d.s, en: [...(d.s?.en || []), ...aliases[d.o]] } } : d));
+  const medicines = buildMedicines(medRaw ? JSON.parse(medRaw) : [], desRaw ? JSON.parse(desRaw) : [], forMatch);
 
   // 5. ERN member hospitals (European Commission PDFs) + coordinates (cached in data/ern-geo.json)
   if (!FIX) {

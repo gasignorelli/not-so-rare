@@ -1,0 +1,6 @@
+{
+  "note": "Extra English names used only to link EMA medicines to Orphanet diseases, when the EMA wording differs from every Orphanet name or synonym. Reviewed by hand.",
+  "aliases": {
+    "70": ["5q spinal muscular atrophy", "spinal muscular atrophy", "5q-SMA"]
+  }
+}

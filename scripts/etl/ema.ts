@@ -87,7 +87,9 @@ export function buildMedicines(medJson: unknown, desJson: unknown, diseases: Dis
   const orphanProducts = new Set(des.flatMap((r) => s(r.related_ema_product_number).split(/[;,]+/)).map(pnum).filter(Boolean));
 
   for (const r of meds) {
-    const text = [s(r.therapeutic_indication), s(r.condition_indication), s(r.therapeutic_area_mesh)].filter(Boolean).join(" . ");
+    // MeSH terms come inverted ("Muscular Atrophy, Spinal"): add the natural order too
+    const mesh = s(r.therapeutic_area_mesh).split(/\s*;\s*/).filter(Boolean).map((m) => (m.includes(", ") ? m.split(", ").reverse().join(" ") : m));
+    const text = [s(r.therapeutic_indication), s(r.condition_indication), ...mesh].filter(Boolean).join(" . ");
     const hits = idx.find(text);
     if (!hits.length) continue;
     matchedMedicines++;

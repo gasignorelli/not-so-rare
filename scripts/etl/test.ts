@@ -53,6 +53,9 @@ async function main() {
   );
   assert.equal(grp.byOrpha["10"].med[0].match, "exact", "group matched near the start");
   assert.equal(grp.byOrpha["70"].med[0].via, "Spinal muscular atrophy", "specific disease inherits from the group");
+  const mesh = buildMedicines({ data: [{ category: "Human", name_of_medicine: "Meshy", therapeutic_indication: "Indicated in adults.", therapeutic_area_mesh: "Muscular Atrophy, Spinal" }] }, { data: [] },
+    [{ o: 70, n: { en: "Proximal spinal muscular atrophy" }, s: { en: ["spinal muscular atrophy"] }, g: "Disorder" }]);
+  assert.ok(mesh.byOrpha["70"]?.med.length, "inverted MeSH term matched");
   console.log("✓ ETL tests passed", med.stats);
 }
 main().catch((e) => { console.error("✗", e.message); process.exit(1); });

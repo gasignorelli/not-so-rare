@@ -141,3 +141,6 @@ textarea.tpl { width: 100%; min-height: 170px; font: 15px/1.5 var(--text); borde
 .mini { width: 220px; height: 120px; background: var(--band); border-radius: 14px; overflow: hidden; position: relative; }
 .mini .fig { min-height: 0; position: absolute; inset: 0; margin: 0; }
 @media (max-width: 900px) { .mini { display: none; } }
+.hosp { list-style: none; padding: 0; margin: 8px 0; }
+.hosp li { border-top: 1px solid var(--line); padding: 12px 0; }
+.hosp li b { font-size: 16px; }

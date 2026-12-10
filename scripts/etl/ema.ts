@@ -62,8 +62,8 @@ export class NameIndex {
         const g = toks.slice(i, i + len).join(" ");
         for (const e of this.map.get(g) || []) {
           if (found.get(e.o) === "exact") continue;
-          if (e.group && e.tokens < 3) continue;
           const m = i <= 12 ? "exact" : "partial";
+          if (e.group && e.tokens < 3 && m !== "exact") continue;
           if (!found.has(e.o) || m === "exact") found.set(e.o, m);
         }
       }
@@ -83,7 +83,8 @@ export function buildMedicines(medJson: unknown, desJson: unknown, diseases: Dis
   if (meds[0]) console.log("  EMA medicine keys:", Object.keys(meds[0]).join(", "));
   if (des[0]) console.log("  EMA designation keys:", Object.keys(des[0]).join(", "));
   // a medicine is an orphan medicine if an orphan designation points to its EMA product number
-  const orphanProducts = new Set(des.map((r) => s(r.related_ema_product_number)).filter(Boolean).flatMap((x) => x.split(/[;,\s]+/)));
+  const pnum = (x: string) => { const m = /(\d{3,})\s*$/.exec(x.trim()); return m ? String(Number(m[1])) : ""; };
+  const orphanProducts = new Set(des.flatMap((r) => s(r.related_ema_product_number).split(/[;,]+/)).map(pnum).filter(Boolean));
 
   for (const r of meds) {
     const text = [s(r.therapeutic_indication), s(r.condition_indication), s(r.therapeutic_area_mesh)].filter(Boolean).join(" . ");
@@ -97,7 +98,7 @@ export function buildMedicines(medJson: unknown, desJson: unknown, diseases: Dis
       name: s(r.name_of_medicine || r.medicine_name || r.name),
       inn: s(r.international_non_proprietary_name_common_name || r.active_substance) || undefined,
       status: s(r.medicine_status) || undefined,
-      orphan: (orphanKey ? yes(r[orphanKey]) : false) || (!!ema && orphanProducts.has(ema)) || undefined,
+      orphan: (orphanKey ? yes(r[orphanKey]) : false) || (!!ema && orphanProducts.has(pnum(ema))) || undefined,
       conditional: condKey ? yes(r[condKey]) || undefined : undefined,
       decision: s(r.european_commission_decision_date) || undefined,
       url: s(r.medicine_url) || undefined,
@@ -134,7 +135,10 @@ export function buildMedicines(medJson: unknown, desJson: unknown, diseases: Dis
   for (const d of diseases) {
     if (byOrpha[d.o]) continue;
     const mine = [d.n.en, ...(d.s?.en || [])].map((x) => ` ${norm(x)} `);
-    const src = matched.filter((m) => m.d.o !== d.o && m.names.some((n) => mine.some((x) => x.includes(` ${n} `)))).slice(0, 2);
+    const mineCore = mine.map((x) => x.trim()).filter((x) => x.split(" ").length >= 2);
+    const broader = matched.filter((m) => m.d.o !== d.o && m.names.some((n) => mine.some((x) => x.includes(` ${n} `))));
+    const narrower = broader.length ? [] : matched.filter((m) => m.d.o !== d.o && m.names.some((n) => mineCore.some((x) => ` ${n} `.includes(` ${x} `))));
+    const src = [...broader, ...narrower].slice(0, 2);
     if (!src.length) continue;
     related++;
     for (const m of src) {
@@ -153,8 +157,10 @@ export function buildMedicines(medJson: unknown, desJson: unknown, diseases: Dis
     v.des = v.des.slice(0, 40);
   }
   console.log(`  related links added to ${related} diseases`);
+  const pick = (r?: Rec) => r ? Object.fromEntries(Object.entries(r).filter(([k]) => /orphan|conditional|product|status|type|category/i.test(k)).map(([k, v]) => [k, s(v).slice(0, 80)])) : {};
   return {
     generated: new Date().toISOString(),
+    sample: { medicineKeys: meds[0] ? Object.keys(meds[0]) : [], designationKeys: des[0] ? Object.keys(des[0]) : [], medicine: pick(meds.find((r) => /galafold/i.test(s(r.name_of_medicine))) || meds[0]), designation: pick(des[0]), orphanProducts: orphanProducts.size },
     byOrpha,
     stats: { medicines: meds.length, designations: des.length, matchedMedicines, matchedDesignations },
   };

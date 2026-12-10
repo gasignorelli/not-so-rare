@@ -40,13 +40,19 @@ async function main() {
   assert.equal(med.byOrpha["98896"].med[0].conditional, true, "conditional flag read");
   // related: a broader name with medicines is inherited by a more specific disease name
   const rel = buildMedicines(
-    { data: [{ category: "Human", name_of_medicine: "Medix", therapeutic_indication: "Treatment of spinal muscular atrophy", ema_product_number: "EMEA/H/C/1" }] },
-    { data: [{ intended_use: "Treatment of Rett syndrome", related_ema_product_number: "EMEA/H/C/1" }] },
+    { data: [{ category: "Human", name_of_medicine: "Medix", therapeutic_indication: "Treatment of spinal muscular atrophy", ema_product_number: "EMEA/H/C/000001" }] },
+    { data: [{ intended_use: "Treatment of Rett syndrome", related_ema_product_number: "EMA/H/C/000001" }] },
     [{ o: 1, n: { en: "Spinal muscular atrophy" }, g: "Disorder" }, { o: 2, n: { en: "Proximal spinal muscular atrophy" }, g: "Disorder" }, { o: 3, n: { en: "Rett syndrome" }, g: "Disorder" }],
   );
   assert.equal(rel.byOrpha["2"].med[0].match, "related");
   assert.equal(rel.byOrpha["2"].med[0].via, "Spinal muscular atrophy");
-  assert.equal(rel.byOrpha["1"].med[0].orphan, true, "orphan flag from designation product number");
+  assert.equal(rel.byOrpha["1"].med[0].orphan, true, "orphan flag from designation product number (any format)");
+  const grp = buildMedicines(
+    { data: [{ category: "Human", name_of_medicine: "Spinx", therapeutic_indication: "Treatment of 5q spinal muscular atrophy." }] }, { data: [] },
+    [{ o: 10, n: { en: "Spinal muscular atrophy" }, g: "Group of disorders" }, { o: 70, n: { en: "Proximal spinal muscular atrophy" }, g: "Disorder" }, { o: 71, n: { en: "Muscular atrophy" }, g: "Group of disorders" }],
+  );
+  assert.equal(grp.byOrpha["10"].med[0].match, "exact", "group matched near the start");
+  assert.equal(grp.byOrpha["70"].med[0].via, "Spinal muscular atrophy", "specific disease inherits from the group");
   console.log("✓ ETL tests passed", med.stats);
 }
 main().catch((e) => { console.error("✗", e.message); process.exit(1); });

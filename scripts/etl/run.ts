@@ -5,6 +5,10 @@
 import { download, readFixture, writeJson } from "./util";
 import { parseObo, parseProduct1, parseProduct4, parseProduct6, systemsFor } from "./orphadata";
 import { buildMedicines } from "./ema";
+import { ERN_ZIP, fetchErnCentres, geocodeCentres, type ErnCentre } from "./ern";
+import { existsSync, readFileSync, writeFileSync } from "node:fs";
+import path from "node:path";
+import { CACHE_DIR, DATA_DIR } from "./util";
 import type { Disease, DiseasesFile, Lang, MetaFile, PhenotypesFile } from "../../lib/types";
 
 const FIX = process.argv.includes("--fixtures");
@@ -81,7 +85,29 @@ async function main() {
   const desRaw = await get("EMA orphan designations", SRC.emaDesignations, FIXTURE.emaDesignations);
   const medicines = buildMedicines(medRaw ? JSON.parse(medRaw) : [], desRaw ? JSON.parse(desRaw) : [], items);
 
-  // 5. Write
+  // 5. ERN member hospitals (European Commission PDFs) + coordinates (cached in data/ern-geo.json)
+  if (!FIX) {
+    let ern: ErnCentre[] | null = null;
+    try {
+      console.log("↓ ERN members");
+      const res = await fetch(ERN_ZIP, { headers: { "User-Agent": "NotSoRare-ETL/0.1" } });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const zip = path.join(CACHE_DIR, "ern_memberspernetwork.zip");
+      writeFileSync(zip, Buffer.from(await res.arrayBuffer()));
+      ern = fetchErnCentres(zip);
+    } catch (e) { console.warn(`! ERN download failed: ${(e as Error).message}`); }
+    const ernFile = path.join(DATA_DIR, "ern-centres.json"), geoFile = path.join(DATA_DIR, "ern-geo.json");
+    if (!ern && existsSync(ernFile)) ern = JSON.parse(readFileSync(ernFile, "utf8")).items;
+    if (ern) {
+      const cache = existsSync(geoFile) ? JSON.parse(readFileSync(geoFile, "utf8")) : {};
+      const added = await geocodeCentres(ern, cache, process.env.OSM_CONTACT_EMAIL || "github");
+      writeFileSync(geoFile, JSON.stringify(cache));
+      writeFileSync(ernFile, JSON.stringify({ generated: new Date().toISOString(), source: "European Commission — ERN members per network", items: ern }));
+      console.log(`✓ ERN: ${ern.length} centres, ${ern.filter((c) => c.lat != null).length} with coordinates (${added} new)`);
+    }
+  }
+
+  // 6. Write
   const generated = new Date().toISOString();
   const sizes: Record<string, number> = {};
   sizes.diseases = await writeJson("diseases.json", { generated, source: "Orphadata Science (CC BY 4.0)", items } satisfies DiseasesFile);
@@ -100,6 +126,7 @@ async function main() {
       ...medicines.stats,
     },
     sources: { ...SRC, product1: SRC.product1("{lang}") },
+    ema: medicines.sample,
   };
   await writeJson("meta.json", meta);
   console.log(`✓ data written in ${((Date.now() - t0) / 1000).toFixed(1)}s`, meta.counts, Object.fromEntries(Object.entries(sizes).map(([k, v]) => [k, `${(v / 1e6).toFixed(2)} MB`])));

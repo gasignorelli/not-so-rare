@@ -73,6 +73,8 @@ export interface Designation {
 
 export interface MedicinesFile {
   generated: string;
+  /** field names and a few values seen in the EMA files, to diagnose format changes */
+  sample?: Record<string, unknown>;
   byOrpha: Record<string, { med: Medicine[]; des: Designation[] }>;
   stats: { medicines: number; designations: number; matchedMedicines: number; matchedDesignations: number };
 }
@@ -82,4 +84,5 @@ export interface MetaFile {
   fixtures: boolean;
   counts: Record<string, number>;
   sources: Record<string, string>;
+  ema?: Record<string, unknown>;
 }

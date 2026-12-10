@@ -1,5 +1,5 @@
 import "server-only";
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import path from "node:path";
 import { SYMPTOMS, symptomMatches } from "./hpo-map";
 import { norm, queryTokens, termScore } from "./text";
@@ -12,7 +12,10 @@ let cache: {
   diseases: DiseasesFile; byCode: Map<number, Disease>; phen: PhenotypesFile; med: MedicinesFile; meta: MetaFile;
   index: { d: Disease; terms: { v: string; lang?: Lang; toks: string[] }[] }[];
   orgs: Curated["orgs"]; people: Curated["people"]; ern: Curated["ern"]; care: Curated["care"];
+  centres: ErnCentre[];
 } | null = null;
+
+export interface ErnCentre { network: string; name: string; country: string; ap?: boolean; lat?: number; lon?: number }
 
 export interface Curated {
   orgs: { checked: string; umbrella: { name: string; country: string; url: string }[]; items: { id: string; name: string; country: string; url: string; email: string | null; orpha: number[] }[] };
@@ -40,6 +43,7 @@ function db() {
     people: load("curated/people.json"),
     ern: load("curated/ern.json"),
     care: load("curated/care.json"),
+    centres: existsSync(path.join(DATA, "ern-centres.json")) ? load<{ items: ErnCentre[] }>("ern-centres.json").items : [],
   };
   return cache;
 }
@@ -146,6 +150,8 @@ export function diseaseBundle(o: number) {
   if (!d) return null;
   const ph = (x.phen.byOrpha[o] || []).slice(0, 40).map(([id, f]) => ({ id, term: x.phen.hpo[id] || id, f }));
   const symptomKeys = Object.keys(SYMPTOMS).filter((k) => ph.some((p) => (p.f === 1 || p.f === 2) && symptomMatches(k, p.id, p.term)));
+  const networks: string[] = x.ern.diseaseNetworks[o] || [];
+  const suggested: string[] = networks.length ? [] : [...new Set([...(symptomKeys.includes("seiz") ? ["ERN EpiCARE"] : []), ...(d.sys || []).map((k) => SYS_ERN[k])])].slice(0, 3);
   return {
     disease: d,
     phenotypes: ph,
@@ -154,10 +160,9 @@ export function diseaseBundle(o: number) {
     orgs: x.orgs.items.filter((g) => g.orpha.includes(o)),
     umbrella: x.orgs.umbrella,
     people: x.people.items.filter((p) => p.orpha === o),
-    networks: x.ern.diseaseNetworks[o] || [],
-    suggestedNetworks: x.ern.diseaseNetworks[o]
-      ? []
-      : [...new Set([...(symptomKeys.includes("seiz") ? ["ERN EpiCARE"] : []), ...(d.sys || []).map((k) => SYS_ERN[k])])].slice(0, 3),
+    networks,
+    suggestedNetworks: suggested,
+    centres: x.centres.filter((c) => networks.includes(c.network) || suggested.includes(c.network)),
     ernDirectory: x.ern.directory,
     care: x.care,
     meta: { generated: x.meta.generated, fixtures: x.meta.fixtures },

@@ -51,8 +51,11 @@ export interface Medicine {
   conditional?: boolean;
   decision?: string;
   url?: string;
-  /** "exact" when the indication names the disease or a synonym exactly; "partial" otherwise */
-  match: "exact" | "partial";
+  /** "exact": the indication is about this disease; "partial": it is mentioned; "related": inherited from a broader/related name */
+  match: "exact" | "partial" | "related";
+  /** For "related": the disease name the medicine was matched to */
+  via?: string;
+  ema?: string;
 }
 
 export interface Designation {
@@ -64,7 +67,8 @@ export interface Designation {
   euNumber?: string;
   url?: string;
   relatedProduct?: string;
-  match: "exact" | "partial";
+  match: "exact" | "partial" | "related";
+  via?: string;
 }
 
 export interface MedicinesFile {

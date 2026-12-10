@@ -31,12 +31,22 @@ async function main() {
   const diseases: Disease[] = [...p1].map(([o, e]) => ({ o, n: { en: e.name }, s: { en: e.syns }, g: e.group }));
   const idx = new NameIndex(diseases);
   assert.deepEqual(idx.find("Treatment of Fabry disease"), [{ o: 324, match: "exact" }]);
-  assert.ok(idx.find("For long-term enzyme replacement in patients with a confirmed diagnosis of Fabry disease (alpha-galactosidase A deficiency).").some((h) => h.o === 324 && h.match === "partial"));
+  assert.ok(idx.find("For long-term enzyme replacement in patients with a confirmed diagnosis of Fabry disease (alpha-galactosidase A deficiency).").some((h) => h.o === 324));
+  assert.ok(idx.find("This medicine is used in adults who have already been treated with several other medicines for different conditions including Fabry disease").some((h) => h.o === 324 && h.match === "partial"), "late mention is partial");
   assert.equal(idx.find("Treatment of hypertension").length, 0, "no false match");
 
   const med = buildMedicines(JSON.parse(await readFixture("ema-medicines.json")), JSON.parse(await readFixture("ema-designations.json")), diseases);
   assert.ok(med.byOrpha["70"].med.some((m) => m.name === "Spinraza"), "SMA medicines matched");
   assert.equal(med.byOrpha["98896"].med[0].conditional, true, "conditional flag read");
+  // related: a broader name with medicines is inherited by a more specific disease name
+  const rel = buildMedicines(
+    { data: [{ category: "Human", name_of_medicine: "Medix", therapeutic_indication: "Treatment of spinal muscular atrophy", ema_product_number: "EMEA/H/C/1" }] },
+    { data: [{ intended_use: "Treatment of Rett syndrome", related_ema_product_number: "EMEA/H/C/1" }] },
+    [{ o: 1, n: { en: "Spinal muscular atrophy" }, g: "Disorder" }, { o: 2, n: { en: "Proximal spinal muscular atrophy" }, g: "Disorder" }, { o: 3, n: { en: "Rett syndrome" }, g: "Disorder" }],
+  );
+  assert.equal(rel.byOrpha["2"].med[0].match, "related");
+  assert.equal(rel.byOrpha["2"].med[0].via, "Spinal muscular atrophy");
+  assert.equal(rel.byOrpha["1"].med[0].orphan, true, "orphan flag from designation product number");
   console.log("✓ ETL tests passed", med.stats);
 }
 main().catch((e) => { console.error("✗", e.message); process.exit(1); });

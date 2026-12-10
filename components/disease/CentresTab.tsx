@@ -8,8 +8,8 @@ import { httpsOk, type Suggestion } from "@/lib/supabase";
 
 interface Hosp { name: string; lat: number; lon: number; website: string; phone: string }
 
-export function CentresTab({ name, networks, directory, loc, setLoc, saved, community, onContribute }: {
-  name: string; networks: string[]; directory: string; loc: Loc; setLoc: (l: Loc) => void; saved: ReturnType<typeof useSaved>;
+export function CentresTab({ name, networks, suggested, directory, loc, setLoc, saved, community, onContribute }: {
+  name: string; networks: string[]; suggested: string[]; directory: string; loc: Loc; setLoc: (l: Loc) => void; saved: ReturnType<typeof useSaved>;
   community: Suggestion[]; onContribute: (() => void) | null;
 }) {
   const { T } = useLang();
@@ -37,7 +37,23 @@ export function CentresTab({ name, networks, directory, loc, setLoc, saved, comm
             <a href={directory}>{T("ernDir")} ↗</a>
           </div>
         </article>
-      )) : <div className="empty">{T("ernE")} <a href={directory}>ERN ↗</a></div>}
+      )) : suggested.length ? (
+        <>
+          <h3 className="sec" style={{ fontSize: 18 }}>{T("ernSug")}</h3>
+          <p className="note" style={{ marginTop: -4 }}>{T("ernSugN")}</p>
+          {suggested.map((n) => (
+            <article className="item" key={n}>
+              <h3>{n}</h3>
+              <div className="row"><span className="vb no">{T("sug")}</span></div>
+              <div className="acts">
+                <button className="btn" onClick={() => setRef(n)}>{T("cCentre")}</button>
+                <SaveButton saved={saved} item={{ id: `ern-${n}`, label: `${n} (ERN, ${T("sug").toLowerCase()})` }} />
+                <a href={directory}>{T("ernDir")} ↗</a>
+              </div>
+            </article>
+          ))}
+        </>
+      ) : <div className="empty">{T("ernE")} <a href={directory}>ERN ↗</a></div>}
       {community.map((c) => (
         <article className="item" key={c.id}>
           <h3>{c.name}</h3>

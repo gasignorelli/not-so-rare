@@ -99,7 +99,7 @@ export function DiseaseView({ b }: { b: DiseaseBundle }) {
             {tab === "a" && <CareTab b={b} name={name} />}
             {tab === "t" && <TrialsTab disease={d} name={name} loc={loc} setLoc={setLoc} saved={saved} />}
             {tab === "d" && <DrugsTab medicines={b.medicines} />}
-            {tab === "c" && <CentresTab name={name} networks={b.networks} directory={b.ernDirectory} loc={loc} setLoc={setLoc} saved={saved} community={community.filter((s) => s.kind === "ctr")} onContribute={openContrib} />}
+            {tab === "c" && <CentresTab name={name} networks={b.networks} suggested={b.suggestedNetworks} directory={b.ernDirectory} loc={loc} setLoc={setLoc} saved={saved} community={community.filter((s) => s.kind === "ctr")} onContribute={openContrib} />}
           </section>
           <aside className="side"><div className="box">{savedBox}</div></aside>
         </div>

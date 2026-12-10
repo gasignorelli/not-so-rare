@@ -64,6 +64,7 @@ const pt = {
   send: "Enviar sugestão", sent: "Obrigado! A sugestão foi enviada e aparece como “não verificada”.", sentP: "Obrigado! Vai aparecer depois de verificada.",
   needLogin: "Para enviar sugestões, entre com o seu e-mail.", errReq: "Preencha o nome e, para pessoas, a fonte e a confirmação.", errUrl: "Os links têm de começar por https://", sending: "A enviar…", errSend: "Não foi possível enviar. Tente de novo.",
   login: "Entrar com e-mail", loginPh: "o.seu@email.com", loginSend: "Enviar link de acesso", loginSent: "Enviámos um link para o seu e-mail.", logout: "Sair", noSupa: "A comunidade não está configurada nesta instalação (Supabase).",
+  ernSug: "Redes sugeridas pelos sintomas", ernSugN: "Esta doença ainda não tem uma rede confirmada. Estas redes tratam doenças que afetam os mesmos órgãos: confirme com o seu médico qual é a adequada.", sug: "Sugerida", dRel: "Para uma doença relacionada: {}", dRelN: "Ligados a uma forma mais geral ou relacionada desta doença. Confirme com o seu médico se se aplicam.", s_authorised: "Autorizado", s_withdrawn: "Retirado", s_refused: "Recusado", s_suspended: "Suspenso", s_expired: "Expirada", s_positive: "Ativa", s_negative: "Negativa", s_lapsed: "Caducada",
   mod: "Moderação", modT: "Sugestões por verificar", modE: "Não há sugestões por verificar.", approve: "Verificar", hide: "Ocultar", notAdmin: "Esta página é só para administradores.",
 } satisfies Dict;
 
@@ -131,6 +132,7 @@ const es: Record<Keys, string> = {
   send: "Enviar sugerencia", sent: "¡Gracias! La sugerencia se ha enviado y aparece como «no verificada».", sentP: "¡Gracias! Aparecerá cuando se verifique.",
   needLogin: "Para enviar sugerencias, entra con tu correo.", errReq: "Rellena el nombre y, para personas, la fuente y la confirmación.", errUrl: "Los enlaces deben empezar por https://", sending: "Enviando…", errSend: "No se pudo enviar. Inténtalo de nuevo.",
   login: "Entrar con correo", loginPh: "tu@correo.com", loginSend: "Enviar enlace de acceso", loginSent: "Te hemos enviado un enlace por correo.", logout: "Salir", noSupa: "La comunidad no está configurada en esta instalación (Supabase).",
+  ernSug: "Redes sugeridas por los síntomas", ernSugN: "Esta enfermedad aún no tiene una red confirmada. Estas redes tratan enfermedades que afectan a los mismos órganos: confirma con tu médico cuál es la adecuada.", sug: "Sugerida", dRel: "Para una enfermedad relacionada: {}", dRelN: "Vinculados a una forma más general o relacionada de esta enfermedad. Confirma con tu médico si se aplican.", s_authorised: "Autorizado", s_withdrawn: "Retirado", s_refused: "Rechazado", s_suspended: "Suspendido", s_expired: "Caducada", s_positive: "Activa", s_negative: "Negativa", s_lapsed: "Caducada",
   mod: "Moderación", modT: "Sugerencias por verificar", modE: "No hay sugerencias por verificar.", approve: "Verificar", hide: "Ocultar", notAdmin: "Esta página es solo para administradores.",
 };
 
@@ -196,6 +198,7 @@ const en: Record<Keys, string> = {
   send: "Send suggestion", sent: "Thank you! Your suggestion was sent and shows as “not verified”.", sentP: "Thank you! It will appear once verified.",
   needLogin: "To send suggestions, sign in with your email.", errReq: "Fill in the name and, for people, the source and the confirmation.", errUrl: "Links must start with https://", sending: "Sending…", errSend: "Couldn't send. Please try again.",
   login: "Sign in with email", loginPh: "you@email.com", loginSend: "Send sign-in link", loginSent: "We've emailed you a sign-in link.", logout: "Sign out", noSupa: "Community features aren't configured in this installation (Supabase).",
+  ernSug: "Networks suggested by the symptoms", ernSugN: "This disease has no confirmed network yet. These networks treat diseases affecting the same organs: check with your doctor which one fits.", sug: "Suggested", dRel: "For a related disease: {}", dRelN: "Linked to a broader or related form of this disease. Check with your doctor whether they apply.", s_authorised: "Authorised", s_withdrawn: "Withdrawn", s_refused: "Refused", s_suspended: "Suspended", s_expired: "Expired", s_positive: "Active", s_negative: "Negative", s_lapsed: "Lapsed",
   mod: "Moderation", modT: "Suggestions to verify", modE: "Nothing to verify.", approve: "Verify", hide: "Hide", notAdmin: "This page is for administrators only.",
 };
 

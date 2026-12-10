@@ -133,6 +133,12 @@ export function exploreDiseases(opts: { sys?: SystemKey | null; sym?: string[]; 
   return out.sort((a, b) => b.score - a.score).slice(0, limit);
 }
 
+/** ERN networks that cover each body system, used to suggest a network when none is curated. */
+const SYS_ERN: Record<SystemKey, string> = {
+  mus: "EURO-NMD", ner: "ERN-RND", blo: "EuroBloodNet", met: "MetabERN", lun: "ERN-LUNG", bon: "ERN BOND",
+  hea: "ERN GUARD-HEART", dig: "ERN RARE-LIVER", kid: "ERKNet", dev: "ERN ITHACA", imm: "ERN RITA", ski: "ERN-Skin",
+};
+
 /** Everything the disease page needs, small enough to send to the client. */
 export function diseaseBundle(o: number) {
   const x = db();
@@ -149,6 +155,9 @@ export function diseaseBundle(o: number) {
     umbrella: x.orgs.umbrella,
     people: x.people.items.filter((p) => p.orpha === o),
     networks: x.ern.diseaseNetworks[o] || [],
+    suggestedNetworks: x.ern.diseaseNetworks[o]
+      ? []
+      : [...new Set([...(symptomKeys.includes("seiz") ? ["ERN EpiCARE"] : []), ...(d.sys || []).map((k) => SYS_ERN[k])])].slice(0, 3),
     ernDirectory: x.ern.directory,
     care: x.care,
     meta: { generated: x.meta.generated, fixtures: x.meta.fixtures },
